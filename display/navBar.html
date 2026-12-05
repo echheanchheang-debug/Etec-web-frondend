@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: "Google Sans", sans-serif;
+
+    }
+
+    nav {
+        height: 70px;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    .logo {
+        width: 40%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+
+    }
+
+    .logo img {
+        height: 100px;
+        padding: 2px 20px;
+    }
+
+    .menu {
+        align-items: center;
+        justify-content: space-evenly;
+
+        display: flex;
+        width: 60%;
+
+
+    }
+
+    .menu div {
+        padding: 6px 20px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        transition: 0.2s ease-in-out;
+    }
+
+    .menu div:hover {
+        background-color: rgb(237, 234, 234);
+        border-radius: 5px;
+    }
+
+
+
+    .contact {
+        background-color: rgb(159, 159, 239);
+        border-radius: 5px;
+    }
+
+    svg {
+        margin-bottom: 3px;
+    }
+
+
+
+
+
+    /* new */
+
+    .parent {
+        margin: 40px 10px;
+        width: 200px;
+        height: 50px;
+
+
+    }
+
+    .parent:hover .box {
+        height: 300px;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        overflow: visible;
+
+
+
+
+
+    }
+
+
+    button {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        font-size: 18px;
+        width: 100%;
+        height: 100%;
+    }
+
+    .box {
+        background: #dddbdb;
+
+        width: 100%;
+        height: 0px;
+        transition: 0.1s ease-in-out;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        padding-left: 5px;
+
+    }
+
+    .arrow {
+        transition: all 0.3s ease-in-out;
+        margin-top: 5px;
+    }
+
+    .parent:hover .arrow {
+        transform: rotate(180deg);
+    }
+
+    .box a {
+        visibility: hidden;
+        text-decoration: none;
+        width: 100%;
+        color: black;
+        transition: 0.1s ease-in-out;
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        padding-left: 5px;
+
+    }
+
+    .box a:hover {
+
+        color: #f4c700;
+        text-decoration: underline;
+
+    }
+
+    .parent:hover .box a {
+        visibility: visible;
+    }
+</style>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="image.png" alt="">
+        </div>
+
+        <div class="menu">
+
+            <div class="home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                    fill="#1f1f1f">
+                    <path d="M6,19H9V13h6v6h3V10L12,5.5L6,10v9ZM4,21V9l8-6l8,6V21H13V15H11v6H4Zm8-8.75Z" />
+                </svg>Home</div>
+            <div class="aboutUs"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                    fill="#1f1f1f">
+                    <path
+                        d="M11,17h2V11H11v6Zm1.71-8.29Q13,8.42 13,8q0-0.43-0.29-0.71T12,7T11.29,7.29T11,8q0,0.42 0.29,0.71T12,9t0.71-0.29ZM12,22q-2.07,0-3.9-0.79q-1.82-0.79-3.17-2.14Q3.58,17.73 2.79,15.9T2,12Q2,9.92 2.79,8.1Q3.58,6.27 4.93,4.93Q6.28,3.57 8.1,2.79Q9.93,2 12,2t3.9,0.79t3.17,2.14q1.35,1.35 2.14,3.17Q22,9.92 22,12t-0.79,3.9t-2.14,3.17q-1.35,1.35-3.17,2.14T12,22Zm0-2q3.35,0 5.68-2.32T20,12T17.68,6.32T12,4T6.33,6.32T4,12t2.33,5.68T12,20Zm0-8Z" />
+                </svg>About us</div>
+            <div class="Skill"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                    fill="#1f1f1f">
+                    <path
+                        d="M6,22V17.7q-1.42-1.3-2.21-3.04T3,11Q3,7.25 5.63,4.63T12,2q3.13,0 5.54,1.84q2.41,1.84 3.14,4.79l1.3,5.13q0.13,0.47-0.18,0.86T21,15H19v3q0,0.82-0.59,1.41T17,20H15v2H13V18h4V13h2.7L18.75,9.13q-0.57-2.28-2.45-3.7T12,4Q9.1,4 7.05,6.02T5,10.95q0,1.5 0.61,2.85t1.74,2.4L8,16.8V22H6Zm6.35-9ZM12,16q0.43,0 0.71-0.29T13,15t-0.29-0.71T12,14t-0.71,0.29T11,15t0.29,0.71T12,16Zm-0.75-3.2h1.53q0-0.63 0.16-1.01t0.66-0.94q0.45-0.5 0.88-1.01T14.9,8.5q0-1.05-0.81-1.78T12.08,6q-1,0-1.81,0.57T9.13,8.07L10.5,8.65q0.18-0.55 0.61-0.89q0.44-0.34 0.96-0.34q0.55,0 0.91,0.3T13.35,8.5q0,0.52-0.31,0.94T12.3,10.27q-0.5,0.53-0.78,1.05T11.25,12.8Z" />
+                </svg>Skill</div>
+            <div class="project"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                    fill="#1f1f1f">
+                    <path
+                        d="M4,20q-0.82,0-1.41-0.59T2,18V6Q2,5.18 2.59,4.59T4,4h6l2,2h8q0.83,0 1.41,0.59Q22,7.18 22,8V18q0,0.82-0.59,1.41T20,20H4Zm0-2H20V8H11.18l-2-2H4V18Zm0,0V6V8V18Z" />
+                </svg>Project</div>
+            <div class="contact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                    fill="#1f1f1f">
+                    <path
+                        d="M4,23V21H20v2H4ZM4,3V1H20V3H4Zm8,10q1.25,0 2.13-0.88T15,10T14.13,7.88T12,7T9.88,7.88T9,10t0.88,2.13T12,13ZM4,20q-0.82,0-1.41-0.59T2,18V6Q2,5.18 2.59,4.59T4,4H20q0.83,0 1.41,0.59Q22,5.18 22,6V18q0,0.82-0.59,1.41T20,20H4Zm1.75-2q1.13-1.4 2.72-2.2Q10.08,15 12,15t3.53,0.8T18.25,18H20V6H4V18H5.75ZM8.7,18h6.6q-0.72-0.5-1.56-0.75T12,17t-1.74,0.25T8.7,18Zm2.59-7.29Q11,10.43 11,10q0-0.43 0.29-0.71T12,9t0.71,0.29T13,10t-0.29,0.71T12,11t-0.71-0.29ZM12,12Z" />
+                </svg>Contact</div>
+
+
+        </div>
+        <div>
+            <div class="parent">
+                <button>
+                    Food Menu <svg class="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px"
+                        width="24px" fill="#1f1f1f">
+                        <path d="M12,15.4l-6-6L7.4,8L12,12.6L16.6,8L18,9.4l-6,6Z" />
+                    </svg>
+                </button>
+                <div class="box">
+                    <a href="">1. Noodle</a>
+                    <a href="">2. Kuy Teav</a>
+                    <a href="">3. Spaghetti Carbonara 🇮🇹</a>
+                    <a href="">4. Beef Lok Lak 🇰🇭</a>
+                    <a href="">5. Chicken Katsu Curry 🇯🇵</a>
+                    <a href="">6. Cheeseburger 🇺🇸</a>
+                    <a href="">7. Ramen 🇯🇵</a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+    <div>
+        <div class="parent">
+            <button>
+                Food Menu <svg class="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px"
+                    width="24px" fill="#1f1f1f">
+                    <path d="M12,15.4l-6-6L7.4,8L12,12.6L16.6,8L18,9.4l-6,6Z" />
+                </svg>
+            </button>
+            <div class="box">
+                <a href="">1. Noodle</a>
+                <a href="">2. Kuy Teav</a>
+                <a href="">3. Spaghetti Carbonara 🇮🇹</a>
+                <a href="">4. Beef Lok Lak 🇰🇭</a>
+                <a href="">5. Chicken Katsu Curry 🇯🇵</a>
+                <a href="">6. Cheeseburger 🇺🇸</a>
+                <a href="">7. Ramen 🇯🇵</a>
+
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>

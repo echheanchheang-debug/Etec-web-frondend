@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechLearn | រៀនបច្ចេកវិទ្យាជាមួយគ្នា</title>
+
+  <!-- Bootstrap CSS + Bootstrap Icons (Components & Icons) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Tailwind CSS (Utility Classes) -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- ========== NAVBAR (Bootstrap component + Tailwind colors) ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-slate-900 sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-xl" href="#">
+        <i class="bi bi-code-slash text-indigo-400 me-2"></i>TechLearn
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="បើកម៉ឺនុយ">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#home">ទំព័រដើម</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">វគ្គសិក្សា</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why">ហេតុអ្វីជ្រើសរើស</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">ទំនាក់ទំនង</a></li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <a class="btn btn-primary rounded-pill px-4" href="#courses"><i class="bi bi-person-plus me-1"></i>ចុះឈ្មោះ</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <header id="home" class="bg-gradient-to-br from-slate-900 via-indigo-900 to-indigo-600 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="badge rounded-pill bg-indigo-500 bg-opacity-25 text-indigo-200 px-3 py-2 mb-4">
+          <i class="bi bi-stars me-1"></i>វគ្គថ្មីចាប់ផ្តើមខែនេះ
+        </span>
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+          កសាងអាជីពជា <span class="text-amber-300">Developer</span> ពីថ្ងៃនេះ
+        </h1>
+        <p class="text-lg text-indigo-100 leading-relaxed mb-8 max-w-xl">
+          TechLearn ជួយអ្នកចាប់ពីមូលដ្ឋានដល់ការបង្កើតគម្រោងពិតប្រាកដ ជាមួយមេរៀនជាភាសាខ្មែរ និងលំហាត់អនុវត្តជាក់ស្តែង។
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#courses" class="btn btn-warning btn-lg rounded-pill px-5 fw-semibold">
+            <i class="bi bi-rocket-takeoff me-2"></i>ចាប់ផ្តើមរៀន
+          </a>
+          <a href="#why" class="btn btn-outline-light btn-lg rounded-pill px-5">
+            <i class="bi bi-play-circle me-2"></i>ស្វែងយល់បន្ថែម
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 gap-4 text-center">
+        <div class="bg-white/10 rounded-2xl p-6 backdrop-blur">
+          <div class="text-3xl font-bold">50+</div>
+          <div class="text-sm text-indigo-200 mt-1">មេរៀន</div>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6 backdrop-blur">
+          <div class="text-3xl font-bold">2K+</div>
+          <div class="text-sm text-indigo-200 mt-1">សិស្ស</div>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6 backdrop-blur">
+          <div class="text-3xl font-bold">15</div>
+          <div class="text-sm text-indigo-200 mt-1">គ្រូបង្រៀន</div>
+        </div>
+        <div class="col-span-3 bg-slate-950/60 rounded-2xl p-5 text-left font-mono text-sm text-emerald-300">
+          <div class="text-slate-400 mb-1">// ជំហានដំបូងរបស់អ្នក</div>
+          <div>console.log("Hello, TechLearn!");</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== COURSE CARDS (Bootstrap card + Tailwind grid) ========== -->
+  <section id="courses" class="max-w-6xl mx-auto px-4 py-20">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold mb-3">វគ្គសិក្សាពេញនិយម</h2>
+      <p class="text-slate-500 max-w-2xl mx-auto">ជ្រើសរើសវគ្គដែលស័ក្តិសមនឹងគោលដៅរបស់អ្នក ហើយរៀនតាមល្បឿនខ្លួនឯង។</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+        <div class="bg-gradient-to-r from-orange-400 to-rose-500 text-white p-6 text-center">
+          <i class="bi bi-filetype-html text-6xl"></i>
+        </div>
+        <div class="card-body p-4">
+          <span class="badge bg-success mb-2">មូលដ្ឋាន</span>
+          <h5 class="card-title fw-bold">HTML &amp; CSS សម្រាប់អ្នកថ្មី</h5>
+          <p class="card-text text-slate-500">រៀនបង្កើតរចនាសម្ព័ន្ធ និងរចនាបថវេបសាយដំបូងរបស់អ្នក។</p>
+          <div class="flex justify-between text-sm text-slate-500 mt-3">
+            <span><i class="bi bi-clock me-1"></i>20 ម៉ោង</span>
+            <span><i class="bi bi-star-fill text-warning me-1"></i>4.8</span>
+          </div>
+        </div>
+        <div class="card-footer bg-white border-0 p-4 pt-0 flex justify-between items-center">
+          <span class="text-xl font-bold text-indigo-600">$19</span>
+          <a href="#" class="btn btn-primary rounded-pill">ចុះឈ្មោះ</a>
+        </div>
+      </div>
+
+      <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+        <div class="bg-gradient-to-r from-sky-400 to-indigo-600 text-white p-6 text-center">
+          <i class="bi bi-braces-asterisk text-6xl"></i>
+        </div>
+        <div class="card-body p-4">
+          <span class="badge bg-warning text-dark mb-2">មធ្យម</span>
+          <h5 class="card-title fw-bold">JavaScript &amp; Web App</h5>
+          <p class="card-text text-slate-500">បង្កើតកម្មវិធីវេបដែលមានអន្តរកម្ម ជាមួយគម្រោងពិតប្រាកដ។</p>
+          <div class="flex justify-between text-sm text-slate-500 mt-3">
+            <span><i class="bi bi-clock me-1"></i>35 ម៉ោង</span>
+            <span><i class="bi bi-star-fill text-warning me-1"></i>4.9</span>
+          </div>
+        </div>
+        <div class="card-footer bg-white border-0 p-4 pt-0 flex justify-between items-center">
+          <span class="text-xl font-bold text-indigo-600">$39</span>
+          <a href="#" class="btn btn-primary rounded-pill">ចុះឈ្មោះ</a>
+        </div>
+      </div>
+
+      <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+        <div class="bg-gradient-to-r from-emerald-400 to-teal-600 text-white p-6 text-center">
+          <i class="bi bi-phone text-6xl"></i>
+        </div>
+        <div class="card-body p-4">
+          <span class="badge bg-danger mb-2">កម្រិតខ្ពស់</span>
+          <h5 class="card-title fw-bold">Mobile App Development</h5>
+          <p class="card-text text-slate-500">បង្កើតកម្មវិធីទូរស័ព្ទពីដំបូងរហូតដល់ផ្សព្វផ្សាយលើ Store។</p>
+          <div class="flex justify-between text-sm text-slate-500 mt-3">
+            <span><i class="bi bi-clock me-1"></i>50 ម៉ោង</span>
+            <span><i class="bi bi-star-fill text-warning me-1"></i>4.7</span>
+          </div>
+        </div>
+        <div class="card-footer bg-white border-0 p-4 pt-0 flex justify-between items-center">
+          <span class="text-xl font-bold text-indigo-600">$59</span>
+          <a href="#" class="btn btn-primary rounded-pill">ចុះឈ្មោះ</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== WHY TECHLEARN ========== -->
+  <section id="why" class="bg-white py-20">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8 text-center">
+      <div>
+        <i class="bi bi-translate text-4xl text-indigo-600"></i>
+        <h3 class="text-lg font-semibold mt-3 mb-1">មេរៀនជាភាសាខ្មែរ</h3>
+        <p class="text-slate-500">យល់ងាយ ព្រោះពន្យល់ជាភាសាដែលអ្នកស្គាល់។</p>
+      </div>
+      <div>
+        <i class="bi bi-laptop text-4xl text-indigo-600"></i>
+        <h3 class="text-lg font-semibold mt-3 mb-1">រៀនតាមគម្រោងពិត</h3>
+        <p class="text-slate-500">រៀនបណ្តើរ បង្កើតបណ្តើរ ដើម្បីមាន Portfolio។</p>
+      </div>
+      <div>
+        <i class="bi bi-patch-check text-4xl text-indigo-600"></i>
+        <h3 class="text-lg font-semibold mt-3 mb-1">វិញ្ញាបនបត្រ</h3>
+        <p class="text-slate-500">ទទួលវិញ្ញាបនបត្រនៅពេលបញ្ចប់វគ្គនីមួយៗ។</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="contact" class="bg-slate-900 text-slate-300">
+    <div class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-4 gap-10">
+      <div class="md:col-span-2">
+        <div class="text-white text-xl font-bold mb-3"><i class="bi bi-code-slash text-indigo-400 me-2"></i>TechLearn</div>
+        <p class="text-slate-400 max-w-sm">វេទិការៀនបច្ចេកវិទ្យាសម្រាប់និស្សិត និងអ្នកចង់ផ្លាស់ប្តូរអាជីពនៅកម្ពុជា។</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">តំណរភ្ជាប់</h4>
+        <ul class="list-unstyled space-y-2">
+          <li><a href="#home" class="text-slate-400 text-decoration-none hover:text-white">ទំព័រដើម</a></li>
+          <li><a href="#courses" class="text-slate-400 text-decoration-none hover:text-white">វគ្គសិក្សា</a></li>
+          <li><a href="#why" class="text-slate-400 text-decoration-none hover:text-white">ហេតុអ្វីជ្រើសរើស</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">ទាក់ទងយើង</h4>
+        <ul class="list-unstyled space-y-2 text-slate-400">
+          <li><i class="bi bi-geo-alt me-2"></i>ភ្នំពេញ, កម្ពុជា</li>
+          <li><i class="bi bi-envelope me-2"></i>hello@techlearn.com</li>
+        </ul>
+        <div class="flex gap-3 text-xl mt-4">
+          <a href="#" class="text-slate-400 hover:text-white" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-slate-400 hover:text-white" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+          <a href="#" class="text-slate-400 hover:text-white" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 text-center text-sm text-slate-500 py-5">
+      © 2026 TechLearn។ រក្សាសិទ្ធិគ្រប់យ៉ាង។
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (សម្រាប់ Navbar លើទូរស័ព្ទ) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

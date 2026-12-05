@@ -1,0 +1,109 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans", sans-serif;
+}
+
+.main-container {
+    background-color: rgb(222, 222, 222);
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background-color: #fff;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 10px;
+     width: 290px;
+    overflow: hidden;
+    background: #FDFDFD;
+    background: -moz-linear-gradient(left, #FDFDFD 0%, #D7D7D7 0%, #514857 100%);
+    background: -webkit-linear-gradient(left, #FDFDFD 0%, #D7D7D7 0%, #514857 100%);
+    background: linear-gradient(to right, #FDFDFD 0%, #D7D7D7 0%, #514857 100%);
+}
+
+.image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    position: relative;
+
+}
+
+.img {
+    width: 200px;
+    text-align: center;
+}
+
+.info-container {
+    padding: 10px;
+    border-radius: 15px 15px 0 0;
+    background-color: #fff;
+
+}
+
+
+.model {
+    display: flex;
+    gap: 5px;
+}
+
+.model p {
+    margin-top: 5px;
+    border: 1px solid gray;
+    font-size: 10px;
+    color: rgb(76, 76, 76);
+    padding: 1px 9px;
+    border-radius: 4px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 10px;
+
+}
+
+.content {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.botton {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.price-container .price {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.price-container .sell-price {
+    font-weight: bold;
+}
+
+
+.add {
+    padding: 2px 40px;
+    font-size: 12px;
+    background-color: rgb(79, 79, 99);
+    border: none;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    color: #fff;
+
+
+}
+
+.heart {
+    position: absolute;
+    top: 7px;
+    width: 20px;
+    border: 1px solid;
+    padding: 2px;
+    border-radius: 50%;
+    right: 7px;
+    color: #fff;
+}

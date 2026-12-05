@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: rgb(244, 243, 243);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-image: url(2.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+
+
+        }
+
+        .box {
+            padding: 20px;
+            width: 350px;
+            backdrop-filter: blur(10px);
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            border-radius: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            outline: none;
+            border-radius: 5px;
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+        }
+
+        select {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            outline: none;
+            border-radius: 5px;
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+
+
+        }
+
+
+        h2 {
+            text-align: center;
+        }
+
+        .input {
+            margin-top: 10px;
+        }
+
+        p {
+            margin-bottom: 7px;
+            ;
+        }
+
+        button {
+            margin-top: 40px;
+            background-color: rgb(110, 110, 246);
+            padding: 8px;
+            border: none;
+            border-radius: 10px;
+            color: #fff;
+            width: 100%;
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+        }
+
+
+
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="box">
+
+            <h2>Add Student</h2>
+            <div class="input">
+                <p>Username</p>
+                <input type="text">
+            </div>
+            <div class="input">
+                <p>Email</p>
+                <input type="text">
+            </div>
+            <div class="input">
+                <p>Password</p>
+                <input type="text">
+            </div>
+            <div class="input">
+                <p>Phone Number</p>
+                <input type="text">
+            </div>
+            <div class="input">
+                <p>Select Gender</p>
+                <select name="" id="">
+                    <option value="male">male</option>
+                    <option value="female">female</option>
+                </select>
+
+            </div>
+
+
+            <button>Save Student</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
